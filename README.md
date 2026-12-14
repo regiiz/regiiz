@@ -1,4 +1,4 @@
-# Olá, eu sou a Tati 👋
+# Olá, eu sou a Regis 
 
 Trabalho com **projetos de Ciência de Dados**, do levantamento de requisitos até o dashboard final.
 
